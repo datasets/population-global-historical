@@ -1,6 +1,8 @@
 <a className="gh-badge" href="https://datahub.io/core/population-global-historical"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Global historical population data 
+Global historical population data
+
+This is a frozen snapshot and is no longer updated: it reproduces a fixed appendix from a 1996 book, so there is no updating source.
 
 ## Data
 

@@ -81,5 +81,9 @@
       }
     }
   ],
-  "collection": "demographics"
+  "collection": "demographics",
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-03-04"
+  }
 }
