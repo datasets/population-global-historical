@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/population-global-historical"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-The world had fewer than 1 billion people until after 1800, and more than 5 billion by 1990. Estimates of world population from a million years ago to 1990, from nine historical studies and their average, compiled by Joel Cohen in 1996.
+The world had fewer than 1 billion people until after 1800, and more than 5 billion by 1990. Estimates of world population from a million years ago to 1990, from eight historical studies and their average, compiled by Joel Cohen in 1996.
 
 This is a frozen snapshot and is no longer updated: it reproduces a fixed appendix from a 1996 book, so there is no updating source.
 
