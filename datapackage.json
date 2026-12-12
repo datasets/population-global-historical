@@ -1,6 +1,6 @@
 {
   "name": "population-global-historical",
-  "title": "Global Historical Population",
+  "title": "World Population over History",
   "sources": [
     {
       "title": "Appendix in Joel E. Cohen, *How Many People Can the Earth Support?*, Norton 1996, ISBN 0-393-31495-2"
@@ -85,5 +85,76 @@
   "upkeep": {
     "mode": "frozen",
     "snapshot": "2026-03-04"
-  }
+  },
+  "description": "The world had fewer than 1 billion people until after 1800, and more than 5 billion by 1990. Estimates of world population from a million years ago to 1990, from nine historical studies and their average, compiled by Joel Cohen in 1996.",
+  "views": [
+    {
+      "name": "world-population-since-year-1",
+      "title": "The world passed 1 billion people only after 1800, and 5 billion by 1990",
+      "description": "Average of historical estimates of world population, in billions, from year 1 to 1990.",
+      "resources": [
+        "population"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": "datum.Year >= 1"
+          },
+          {
+            "calculate": "datum.Average / 1000",
+            "as": "billions"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "color": "#111827"
+        },
+        "encoding": {
+          "x": {
+            "field": "Year",
+            "type": "quantitative",
+            "axis": {
+              "title": null,
+              "format": "d",
+              "tickCount": 8,
+              "grid": false
+            },
+            "scale": {
+              "domain": [
+                1,
+                1990
+              ]
+            }
+          },
+          "y": {
+            "field": "billions",
+            "type": "quantitative",
+            "scale": {
+              "zero": true
+            },
+            "axis": {
+              "title": "World population (billions)"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "Year",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "billions",
+              "type": "quantitative",
+              "format": ".2f",
+              "title": "World population (billions)"
+            }
+          ]
+        }
+      }
+    }
+  ]
 }
