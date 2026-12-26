@@ -6,7 +6,7 @@ This is a frozen snapshot and is no longer updated: it reproduces a fixed append
 
 ## Data
 
-The population data starts from -1000000 BC to 1990 with the average number of people. 
+The data run from 1,000,000 BC to 1990, in millions of people. Negative years are BC. `Average` is the mean of the estimates given for that year, so it can jump where the studies differ or only one of them covers a year.
 There are several population data from the different reports such as: `Deevey,McEvedy and Jones 1978,Durand Low,Durand High,Clark,Biraben,Blaxter,UN,Kremer`.
 
 
