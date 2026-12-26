@@ -3,7 +3,8 @@
   "title": "World Population over History",
   "sources": [
     {
-      "title": "Appendix in Joel E. Cohen, *How Many People Can the Earth Support?*, Norton 1996, ISBN 0-393-31495-2"
+      "title": "Appendix in Joel E. Cohen, *How Many People Can the Earth Support?*, Norton 1996, ISBN 0-393-31495-2",
+      "path": "https://wwnorton.com/books/9780393314953"
     }
   ],
   "licenses": [
