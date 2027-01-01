@@ -1,6 +1,6 @@
 {
   "name": "population-global-historical",
-  "title": "World Population over History",
+  "title": "World population through history, from 1 million BC to 1990",
   "sources": [
     {
       "title": "Appendix in Joel E. Cohen, *How Many People Can the Earth Support?*, Norton 1996, ISBN 0-393-31495-2",
@@ -87,7 +87,7 @@
     "mode": "frozen",
     "snapshot": "2026-03-04"
   },
-  "description": "The world had fewer people in 1400 than in 1200. It did not reach 1 billion until after 1800, then passed 5 billion by 1990. Estimates of world population from a million years ago to 1990, from eight historical studies and their average, compiled by Joel Cohen in 1996.",
+  "description": "How many people were alive in 1 million BC? About 125,000, by one estimate. By 10,000 BC there were about 4 million, by AD 1 about 235 million and by 1900 1.6 billion. Estimates of world population from eight historical studies and their average, a million years ago to 1990, compiled by Joel Cohen.",
   "views": [
     {
       "name": "world-population-since-year-1",

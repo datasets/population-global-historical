@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/population-global-historical"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-The world had fewer people in 1400 than in 1200. It did not reach 1 billion until after 1800, then passed 5 billion by 1990. Estimates of world population from a million years ago to 1990, from eight historical studies and their average, compiled by Joel Cohen in 1996.
+In 1 million BC there were about 125,000 people in the world, by the one estimate that goes back that far. By 10,000 BC there were about 4 million, by AD 1 about 235 million, and by 1900 about 1.6 billion. These are estimates of world population from a million years ago to 1990, from eight historical studies and their average, compiled by Joel Cohen in 1996. The world had fewer people in 1400 than in 1200.
 
 This is a frozen snapshot and is no longer updated: it reproduces a fixed appendix from a 1996 book, so there is no updating source.
 
